@@ -14,7 +14,6 @@ Install and configure a Docker-executor GitLab Runner.
 roles:
   - name: dotknewt.ludus_gitlab_runner
     src: https://github.com/dotknewt/ludus_gitlab_runner
-    version: 2.0.0
 ```
 
 ## Range Config
