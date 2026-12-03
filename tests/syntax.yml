@@ -8,7 +8,7 @@
       ansible.builtin.fail:
         msg: This playbook is for --syntax-check only; do not run it normally.
   roles:
-    - role: dotknewt.linux_gitlab_runner
+    - role: dotknewt.ludus_gitlab_runner
       vars:
         ludus_gitlab_runner_url: https://gitlab.example.com
         ludus_gitlab_runner_auth_token: example-runner-token
